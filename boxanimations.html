@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 60px;
+        height: 60px;
+        background: red;
+        animation: moveBox 4s infinite ease-in-out;
+      }
+
+      @keyframes moveBox {
+        0% {
+          transform: translate(0, 0);
+          background: red;
+        }
+        25% {
+          transform: translate(150px, 0);
+          background: blue;
+        }
+        50% {
+          transform: translate(150px, 150px);
+          background: green;
+        }
+        75% {
+          transform: translate(0, 150px);
+          background: orange;
+        }
+        100% {
+          transform: translate(0, 0);
+          background: purple;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>
